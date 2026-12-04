@@ -128,7 +128,8 @@ const unidadesExpandidas = {
     { slug: '11-acl-seguridad/03-acl-estandar', label: '3 · ACL estándar' },
     { slug: '11-acl-seguridad/04-acl-extendida-y-nombrada', label: '4 · ACL extendida y nombrada' },
     { slug: '11-acl-seguridad/05-port-security', label: '5 · Port Security' },
-    { slug: '11-acl-seguridad/06-cierre', label: '6 · Cierre' },
+    { slug: '11-acl-seguridad/06-vpn', label: '6 · VPN: la frontera cifrada' },
+    { slug: '11-acl-seguridad/07-cierre', label: '7 · Cierre' },
   ],
   '10-nat-pat': [
     { slug: '10-nat-pat/01-que-es-nat', label: '1 · ¿Qué es NAT?' },

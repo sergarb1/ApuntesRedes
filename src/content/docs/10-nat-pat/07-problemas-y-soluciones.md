@@ -78,6 +78,8 @@ NAT-T:  UDP | ESP | payload  →  NAT traduce UDP sin problema, IPsec intacto
 
 **STUN/TURN/ICE** son la familia de técnicas de *NAT traversal* que usan VoIP y WebRTC: STUN descubre tu IP pública real, TURN actúa de retransmisor cuando ni siquiera eso basta, e ICE coordina todas las opciones.
 
+> 🔗 **¿Qué es IPsec de verdad?** Aquí solo lo vimos como «el protocolo de VPN que se pelea con NAT». El concepto completo (túnel cifrado, site-to-site vs acceso remoto, qué oculta y qué no) está en la [unidad de seguridad: VPN](/ApuntesRedes/11-acl-seguridad/06-vpn).
+
 ---
 
 ## 📡 Bonus: WAN heredada (CE d)

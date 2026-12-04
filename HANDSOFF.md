@@ -6,10 +6,10 @@ cerrar la sesión. Las convenciones permanentes (estructura de las unidades,
 estilo, idioma es-ES, reglas de diagramas) viven en `AGENTS.md`; aquí solo va
 el estado del trabajo.
 
-- **Último estado:** revisión de diagramas UD01–UD13 completada; repaso
-  estético de los diagramas de las unidades 8 a 13; tres boletines Packet
-  Tracer nuevos (enrutamiento estático, OSPF de una sola área y ACL) y ajustes
-  en la unidad de traducción de direcciones (título y CG-NAT).
+- **Último estado:** punto nuevo de **VPN en la unidad de seguridad**
+  (`11-acl-seguridad/06-vpn.md`, cierre renumerado a 07); revisión de
+  diagramas UD01–UD13; tres boletines Packet Tracer (enrutamiento estático,
+  OSPF y ACL) y ajustes en la unidad de traducción de direcciones.
 - **Autoría:** solo Sergi Garcia Barea. Sin otros contribuidores y sin
   atribución a Codebuff/Freebuff en commits ni documentación (ver `AGENTS.md`).
 
@@ -47,6 +47,19 @@ solo con confirmación explícita.
   reutiliza `u13-fhrp`.
 
 ### Boletines y contenido (sesión posterior)
+
+- **VPN (UD11):** nuevo punto `06-vpn.md` («la frontera cifrada»): concepto
+  de túnel cifrado, site-to-site vs acceso remoto, pilares
+  confidencialidad/integridad/autenticación, IPsec/SSL/WireGuard a nivel idea,
+  qué NO oculta la VPN y tabla ACL/firewall/VPN. El cierre pasó de 06 a 07
+  (fichero, sidebar, índice, pies de navegación, objetivo y tabla de CEs
+  apuntan al laboratorio en el punto 7). Trazos: NAT-T en U10 enlaza al punto,
+  FAQ de cifrado del cierre de U11 enlaza, entrada **VPN** en el glosario de
+  la introducción y pregunta 6 de entrevista sobre ACL vs VPN. Sin CEs
+  oficiales de VPN (igual que HA). Verificado: check:unidad 11, check-uds,
+  check-links, astro build (198 páginas); export completo (docx 83/0, EPUB y
+  PDF regenerados con `pdf:local` + Chrome del sistema).
+
 
 - **Boletines Packet Tracer de enrutamiento estático, OSPF y ACL:** creados
   `boletin-U08-packettracer(-resuelto)`, `boletin-U09-packettracer(-resuelto)` y

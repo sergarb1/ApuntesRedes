@@ -41,6 +41,7 @@ Cada término está resumido intencionadamente en una frase muy corta. Si necesi
 | **Router** | Máquina que une redes distintas y decide la ruta de cada paquete. | El semáforo con mapa que te guía hacia la autopista. |
 | **Servidor** | Máquina preparada para dar servicio a muchos clientes a la vez. | La biblioteca central del barrio. |
 | **Switch** | Conecta los equipos de una red y sabe quién está en cada puerto físico. | La centralita telefónica del edificio. |
+| **VPN** | Túnel cifrado por una red pública para que dos equipos hablen como si tuvieran cable privado. | El conducto secreto bajo la calle pública. |
 | **Wi-Fi** | Técnica de transmisión de datos por el aire, mediante ondas y sin cables. | El camino invisible frente al camino asfaltado (el cable). |
 
 ---

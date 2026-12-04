@@ -1,15 +1,15 @@
 ---
-title: "6 · Cierre"
-description: El cierre práctico, con listas, wildcards y muñecos rusos 🛡️
+title: "7 · Cierre"
+description: "El cierre práctico, con listas, wildcards y muñecos rusos 🛡️"
 ---
 
 <p><small>El cierre práctico, con listas, wildcards y muñecos rusos 🛡️</small></p>
 
-> 🗺️ **Estás en:** 🛡️ **ACLs y seguridad de red** → 6 · Cierre
+> 🗺️ **Estás en:** 🛡️ **ACLs y seguridad de red** → 7 · Cierre
 
 ---
 
-Has terminado la teoría: sabes cómo un paquete cruza las dos aduanas del router, escribes ACLs estándar y extendidas, colocas wildcards sin despeinarte, jugaste con time-range y established, y proteges puertos con Port Security. Este cierre es el aterrizaje: juegos, un laboratorio con filtrados rotos y las preguntas de la entrevista. Léelo justo después del [punto 5](/ApuntesRedes/11-acl-seguridad/05-port-security) y antes de abrir los boletines.
+Has terminado la teoría: sabes cómo un paquete cruza las dos aduanas del router, escribes ACLs estándar y extendidas, colocas wildcards sin despeinarte, jugaste con time-range y established, proteges puertos con Port Security y ya sabes qué es (y qué no es) una VPN. Este cierre es el aterrizaje: juegos, un laboratorio con filtrados rotos y las preguntas de la entrevista. Léelo justo después del [punto 6](/ApuntesRedes/11-acl-seguridad/06-vpn) y antes de abrir los boletines.
 
 ---
 
@@ -188,8 +188,9 @@ Vertical:
 3. **"¿Qué es el deny implícito y qué consecuencias tiene al editar una ACL numerada?"**
 4. **"¿Cómo protegerías el acceso de administración de un router Cisco?"**
 5. **"¿Qué es Port Security y cuándo lo activarías?"**
+6. **"¿Qué diferencia hay entre una ACL y una VPN? ¿Puedo usar solo una de las dos?"**
 
-> 💡 **Cómo encararlas:** la 1: estándar = solo origen, cerca del destino; extendida = origen+destino+protocolo+puerto, cerca del origen. La 2, algo así: `access-list 110 deny tcp any host 192.168.20.10 eq 23` + `access-list 110 permit ip any any` (y menciona que SSH es TCP 22, que ya pasa por el permit). La 3: toda ACL termina en deny any invisible; al borrar una numerada, la interfaz queda **sin filtro** mientras la reescribes → usa nombradas y edita línea a línea. La 4: contraseñas fuertes, SSH (no telnet), access-class en VTY con ACL, banner, usuarios locales y logging; en serio, AAA/RADIUS. La 5: seguridad de capa 2 por MAC en el puerto; en puertos de usuario y en accesos públicos, con sticky + restrict/shutdown según el entorno.
+> 💡 **Cómo encararlas:** la 1: estándar = solo origen, cerca del destino; extendida = origen+destino+protocolo+puerto, cerca del origen. La 2, algo así: `access-list 110 deny tcp any host 192.168.20.10 eq 23` + `access-list 110 permit ip any any` (y menciona que SSH es TCP 22, que ya pasa por el permit). La 3: toda ACL termina en deny any invisible; al borrar una numerada, la interfaz queda **sin filtro** mientras la reescribes → usa nombradas y edita línea a línea. La 4: contraseñas fuertes, SSH (no telnet), access-class en VTY con ACL, banner, usuarios locales y logging; en serio, AAA/RADIUS. La 5: seguridad de capa 2 por MAC en el puerto; en puertos de usuario y en accesos públicos, con sticky + restrict/shutdown según el entorno. La 6: la ACL **filtra** (qué tráfico pasa) y no cifra; la VPN **cifra y encapsula** el tráfico en tránsito y no decide quién entra a la red de la empresa. Complementarias: sin ACL, el túnel no evita el acceso no deseado; sin VPN, el tráfico entre sedes viaja en claro por Internet.
 
 ---
 
@@ -205,7 +206,7 @@ Sí, y es normal: una por dirección por interfaz (y por protocolo: IP/IPv6 sepa
 
 > ❓ **¿Las ACLs cifran el tráfico o protegen de los usuarios internos "confiables"?**
 
-Ni cifran ni leen la mente: filtran por cabeceras (IP, puertos), no por contenido ni por intención. Contra tráfico interno malicioso ayudan (segmentación + filtrado entre VLANs), pero no sustituyen a la autenticación (802.1X), la inspección (firewall) ni el cifrado (VPN/TLS).
+Ni cifran ni leen la mente: filtran por cabeceras (IP, puertos), no por contenido ni por intención. Contra tráfico interno malicioso ayudan (segmentación + filtrado entre VLANs), pero no sustituyen a la autenticación (802.1X), la inspección (firewall) ni el cifrado ([VPN/TLS](/ApuntesRedes/11-acl-seguridad/06-vpn)).
 
 ---
 
@@ -223,9 +224,9 @@ El paquete curioso de invitados volvió a casa con dos puertas en la cara (la AC
 
 | CE | Criterio | Cubierto |
 |---|---|---|
-| i) | Filtrado de tráfico (ACLs) | ✅ Puntos 1-4 + ⚡ Laboratorio (punto 6) |
-| j) | Listas de control de acceso | ✅ Puntos 2-4 + 🧠 Atrévete a pensar (punto 6) |
+| i) | Filtrado de tráfico (ACLs) | ✅ Puntos 1-4 + ⚡ Laboratorio (punto 7) |
+| j) | Listas de control de acceso | ✅ Puntos 2-4 + 🧠 Atrévete a pensar (punto 7) |
 
 ---
 
-📚 [Volver al índice de la unidad](/ApuntesRedes/11-acl-seguridad) · **Anterior:** [05 · Port Security](/ApuntesRedes/11-acl-seguridad/05-port-security) · **Siguiente:** [Redes inalámbricas](/ApuntesRedes/12-redes-inalambricas)
+📚 [Volver al índice de la unidad](/ApuntesRedes/11-acl-seguridad) · **Anterior:** [6 · VPN](/ApuntesRedes/11-acl-seguridad/06-vpn) · **Siguiente:** [Redes inalámbricas](/ApuntesRedes/12-redes-inalambricas)

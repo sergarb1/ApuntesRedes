@@ -136,4 +136,4 @@ Switch# show mac address-table secure
 
 ---
 
-📚 [Volver al índice de la unidad](/ApuntesRedes/11-acl-seguridad) · **Anterior:** [4 · ACL extendida y nombrada](/ApuntesRedes/11-acl-seguridad/04-acl-extendida-y-nombrada) · **Siguiente:** [6 · Cierre](/ApuntesRedes/11-acl-seguridad/06-cierre)
+📚 [Volver al índice de la unidad](/ApuntesRedes/11-acl-seguridad) · **Anterior:** [4 · ACL extendida y nombrada](/ApuntesRedes/11-acl-seguridad/04-acl-extendida-y-nombrada) · **Siguiente:** [6 · VPN: la frontera cifrada](/ApuntesRedes/11-acl-seguridad/06-vpn)
