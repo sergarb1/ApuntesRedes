@@ -452,8 +452,8 @@ node scripts/lib-add.mjs docs/libraries/network-topology-icons.excalidrawlib 8 4
 
 | Fichero | Sección `.md` | Contenido |
 |---|---|---|
-| `u09-igp-egp` | `01-intro-y-protocolos.md` · IGP frente a EGP | Autónomos internos (RIP, OSPF, EIS-IS) frente a BGP entre AS |
-| `u09-areas-ospf` | `02-areas-y-tipos-de-routers.md` · Áreas OSPF | Backbone área 0 con ABR/ASBR y áreas 1/2/3 con routers internos |
+| `u09-igp-egp` | `01-intro-y-protocolos.md` · IGP frente a EGP | Autónomos internos (RIP, OSPF, IS-IS) frente a BGP entre AS; la flecha EGP va de R2 al router del ISP |
+| `u09-areas-ospf` | `02-areas-y-tipos-de-routers.md` · Áreas OSPF | Backbone área 0 con ABR (R2) y ASBR (R0) conectado a la red externa 172.16.0.0/16; áreas 1 y 2 con routers internos |
 | `u09-dr-bdr` | `03-drdbs-y-vecinos.md` · DR y BDR | Elección de DR/BDR en una red multiacceso y relación con los demás routers |
 | `u09-coste-ruta` | `04-metrica-y-convergencia.md` · Coste y convergencia | Coste de ancho de banda y recálculo de LSAs al caer un enlace |
 | `u09-escalera-ospf` | `08-diagnostico-ospf.md` · La escalera del diagnóstico | 5 peldaños de comprobación: neighbor → adjacency → LSDB → SPF → forwarding |
@@ -479,7 +479,7 @@ node scripts/lib-add.mjs docs/libraries/network-topology-icons.excalidrawlib 8 4
 |---|---|---|
 | `u12-ess-roaming` | `01-que-es-una-wlan.md` · Topología ESS y roaming | Un solo SSID "Empresa" con 3 APs (BSSID ...:01/02/03, canales 1/6/11) y clientes con roaming entre celdas |
 | `u12-antenas-patron` | `02-medios-inalambricos.md` · Tipos de antena | Donut omnidireccional 360° alrededor del AP frente al haz direccional concentrado en el objetivo |
-| `u12-cobertura-canales` | `03-planificacion-canales.md` · Cobertura y canales | 3 aulas con AP-1 ch1, AP-2 ch6 y AP-3 ch11, celdas solapadas ~15-20 % en el pasillo |
+| `u12-cobertura-canales` | `03-planificacion-canales.md` · Cobertura y canales | 6 aulas en dos filas con AP-1 ch1, AP-2 ch6 y AP-3 ch11, celdas grandes solapadas ~15-20 % en el pasillo |
 | `u12-ssid-vlan` | `05-seguridad-wlan.md` · SSID y VLAN | AP solo puente → switch 802.1Q → VLAN 10 CORP (802.1X + RADIUS) y VLAN 99 INVITADOS |
 | `u12-capwap-wlc` | `07-aps-y-wlc.md` · AP lightweight y WLC | AP ligero (solo radio) + túnel CAPWAP al WLC (cerebro: SSIDs, VLANs, RRM, roaming, 802.1X) |
 
@@ -490,7 +490,7 @@ node scripts/lib-add.mjs docs/libraries/network-topology-icons.excalidrawlib 8 4
 | `u13-redundancia-capas` | `01-disponibilidad-y-spofs.md` · Redundancia por capas | Redundancia de enlace, de equipo (apilado) y de ruta (FHRP) frente al punto único de fallo |
 | `u13-stp-failover` | `02-stp-redundancia.md` · La redundancia en acción | Diamante Dist-1/2 + Acceso-A/B con el enlace Dist-2 ↔ Acceso-B bloqueado (dashed rojo) y el resto de caminos activos |
 | `u13-etherchannel` | `03-etherchannel.md` · Etherchannel | Agregación de 2 enlaces físicos en 1 lógico (Po1) con LACP activo/activo |
-| `u13-stacking` | `04-stacking.md` · Stacking | Dos switches apilados en un solo sistema lógico con stack port y MDC |
+| `u13-stacking` | `04-stacking.md` · Stacking | SW-1 (master) y SW-2/SW-3 (members) unidos en anillo stack: un solo sistema lógico |
 | `u13-fhrp` | `05-fhrp.md` · FHRP y VRRP **y** `06-hsrp-cisco.md` · Escenario base | R1 activo (192.168.1.2) + R2 respaldo (192.168.1.3) con IP virtual 192.168.1.1 y MAC 0000.0c07.ac01 — **mismo SVG referenciado en dos páginas** |
 
 ### Fotos stock (criterio por unidad)

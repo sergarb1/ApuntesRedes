@@ -48,12 +48,7 @@
       "height": 360,
       "angle": 0,
       "backgroundColor": "#eff6ff",
-      "boundElements": [
-        {
-          "id": "a-egp",
-          "type": "arrow"
-        }
-      ],
+      "boundElements": null,
       "fillStyle": "solid",
       "frameId": null,
       "groupIds": [],
@@ -171,6 +166,10 @@
         },
         {
           "id": "a-r2r3",
+          "type": "arrow"
+        },
+        {
+          "id": "a-egp",
           "type": "arrow"
         }
       ],
@@ -386,12 +385,7 @@
       "height": 360,
       "angle": 0,
       "backgroundColor": "#f0fdf4",
-      "boundElements": [
-        {
-          "id": "a-egp",
-          "type": "arrow"
-        }
-      ],
+      "boundElements": null,
       "fillStyle": "solid",
       "frameId": null,
       "groupIds": [],
@@ -452,7 +446,7 @@
       "id": "isp",
       "type": "rectangle",
       "x": 880,
-      "y": 190,
+      "y": 180,
       "width": 180,
       "height": 64,
       "angle": 0,
@@ -461,6 +455,10 @@
         {
           "id": "isp-label",
           "type": "text"
+        },
+        {
+          "id": "a-egp",
+          "type": "arrow"
         }
       ],
       "fillStyle": "solid",
@@ -524,8 +522,8 @@
     {
       "id": "a-egp",
       "type": "arrow",
-      "x": 608,
-      "y": 280,
+      "x": 494,
+      "y": 212,
       "angle": 0,
       "backgroundColor": "transparent",
       "boundElements": [
@@ -537,7 +535,7 @@
       "elbowed": false,
       "endArrowhead": "arrow",
       "endBinding": {
-        "elementId": "zoneB",
+        "elementId": "isp",
         "fixedPoint": null,
         "focus": 0,
         "gap": 4
@@ -559,7 +557,7 @@
           0
         ],
         [
-          144,
+          382,
           0
         ]
       ],
@@ -568,7 +566,7 @@
       "seed": 433081615,
       "startArrowhead": null,
       "startBinding": {
-        "elementId": "zoneA",
+        "elementId": "r2",
         "fixedPoint": null,
         "focus": 0,
         "gap": 4
@@ -578,7 +576,9 @@
       "strokeWidth": 2,
       "updated": 1791920307032,
       "version": 1,
-      "versionNonce": 174667483
+      "versionNonce": 174667483,
+      "width": 382,
+      "height": 0
     },
     {
       "id": "r1-label",
@@ -695,7 +695,7 @@
       "id": "isp-label",
       "type": "text",
       "x": 890,
-      "y": 206,
+      "y": 196,
       "width": 160,
       "height": 32,
       "angle": 0,
@@ -731,8 +731,8 @@
     {
       "id": "a-egp-label",
       "type": "text",
-      "x": 635,
-      "y": 242,
+      "x": 634,
+      "y": 174,
       "width": 102.9,
       "height": 27.4,
       "angle": 0,

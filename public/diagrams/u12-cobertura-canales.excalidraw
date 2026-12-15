@@ -42,9 +42,9 @@
     {
       "id": "floor",
       "type": "rectangle",
-      "x": 60,
+      "x": 30,
       "y": 90,
-      "width": 900,
+      "width": 950,
       "height": 380,
       "angle": 0,
       "backgroundColor": "#f8f9fa",
@@ -68,6 +68,117 @@
       "updated": 1791926954620,
       "version": 1,
       "versionNonce": 1398753819
+    },
+    {
+      "id": "ap1",
+      "type": "ellipse",
+      "x": 30,
+      "y": 150,
+      "width": 350,
+      "height": 250,
+      "angle": 0,
+      "backgroundColor": "#eff6ff",
+      "boundElements": [
+        {
+          "id": "ap1-label",
+          "type": "text"
+        }
+      ],
+      "fillStyle": "solid",
+      "fontFamily": 3,
+      "fontSize": 16,
+      "frameId": null,
+      "groupIds": [],
+      "index": "a9",
+      "isDeleted": false,
+      "link": null,
+      "locked": false,
+      "opacity": 100,
+      "roughness": 1,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1872304245,
+      "strokeColor": "#2563eb",
+      "strokeStyle": "solid",
+      "strokeWidth": 2,
+      "updated": 1791926954620,
+      "version": 1,
+      "versionNonce": 1236545577
+    },
+    {
+      "id": "ap2",
+      "type": "ellipse",
+      "x": 320,
+      "y": 150,
+      "width": 350,
+      "height": 250,
+      "angle": 0,
+      "backgroundColor": "#f0fdf4",
+      "boundElements": [
+        {
+          "id": "ap2-label",
+          "type": "text"
+        }
+      ],
+      "fillStyle": "solid",
+      "fontFamily": 3,
+      "fontSize": 16,
+      "frameId": null,
+      "groupIds": [],
+      "index": "aA",
+      "isDeleted": false,
+      "link": null,
+      "locked": false,
+      "opacity": 100,
+      "roughness": 1,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1634830864,
+      "strokeColor": "#2f9e44",
+      "strokeStyle": "solid",
+      "strokeWidth": 2,
+      "updated": 1791926954620,
+      "version": 1,
+      "versionNonce": 404302330
+    },
+    {
+      "id": "ap3",
+      "type": "ellipse",
+      "x": 610,
+      "y": 150,
+      "width": 350,
+      "height": 250,
+      "angle": 0,
+      "backgroundColor": "#f0fdf4",
+      "boundElements": [
+        {
+          "id": "ap3-label",
+          "type": "text"
+        }
+      ],
+      "fillStyle": "solid",
+      "fontFamily": 3,
+      "fontSize": 16,
+      "frameId": null,
+      "groupIds": [],
+      "index": "aB",
+      "isDeleted": false,
+      "link": null,
+      "locked": false,
+      "opacity": 100,
+      "roughness": 1,
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2017374903,
+      "strokeColor": "#e8590c",
+      "strokeStyle": "solid",
+      "strokeWidth": 2,
+      "updated": 1791926954620,
+      "version": 1,
+      "versionNonce": 1721617793
     },
     {
       "id": "aula1",
@@ -294,8 +405,8 @@
     {
       "id": "pasil",
       "type": "text",
-      "x": 440,
-      "y": 280,
+      "x": 548,
+      "y": 282,
       "width": 114,
       "height": 20,
       "angle": 0,
@@ -326,117 +437,6 @@
       "version": 1,
       "versionNonce": 982021654,
       "verticalAlign": "top"
-    },
-    {
-      "id": "ap1",
-      "type": "ellipse",
-      "x": 160,
-      "y": 185,
-      "width": 110,
-      "height": 60,
-      "angle": 0,
-      "backgroundColor": "#eff6ff",
-      "boundElements": [
-        {
-          "id": "ap1-label",
-          "type": "text"
-        }
-      ],
-      "fillStyle": "solid",
-      "fontFamily": 3,
-      "fontSize": 16,
-      "frameId": null,
-      "groupIds": [],
-      "index": "a9",
-      "isDeleted": false,
-      "link": null,
-      "locked": false,
-      "opacity": 100,
-      "roughness": 1,
-      "roundness": {
-        "type": 3
-      },
-      "seed": 1872304245,
-      "strokeColor": "#2563eb",
-      "strokeStyle": "solid",
-      "strokeWidth": 2,
-      "updated": 1791926954620,
-      "version": 1,
-      "versionNonce": 1236545577
-    },
-    {
-      "id": "ap2",
-      "type": "ellipse",
-      "x": 440,
-      "y": 185,
-      "width": 110,
-      "height": 60,
-      "angle": 0,
-      "backgroundColor": "#f0fdf4",
-      "boundElements": [
-        {
-          "id": "ap2-label",
-          "type": "text"
-        }
-      ],
-      "fillStyle": "solid",
-      "fontFamily": 3,
-      "fontSize": 16,
-      "frameId": null,
-      "groupIds": [],
-      "index": "aA",
-      "isDeleted": false,
-      "link": null,
-      "locked": false,
-      "opacity": 100,
-      "roughness": 1,
-      "roundness": {
-        "type": 3
-      },
-      "seed": 1634830864,
-      "strokeColor": "#2f9e44",
-      "strokeStyle": "solid",
-      "strokeWidth": 2,
-      "updated": 1791926954620,
-      "version": 1,
-      "versionNonce": 404302330
-    },
-    {
-      "id": "ap3",
-      "type": "ellipse",
-      "x": 730,
-      "y": 185,
-      "width": 110,
-      "height": 60,
-      "angle": 0,
-      "backgroundColor": "#f0fdf4",
-      "boundElements": [
-        {
-          "id": "ap3-label",
-          "type": "text"
-        }
-      ],
-      "fillStyle": "solid",
-      "fontFamily": 3,
-      "fontSize": 16,
-      "frameId": null,
-      "groupIds": [],
-      "index": "aB",
-      "isDeleted": false,
-      "link": null,
-      "locked": false,
-      "opacity": 100,
-      "roughness": 1,
-      "roundness": {
-        "type": 3
-      },
-      "seed": 2017374903,
-      "strokeColor": "#e8590c",
-      "strokeStyle": "solid",
-      "strokeWidth": 2,
-      "updated": 1791926954620,
-      "version": 1,
-      "versionNonce": 1721617793
     },
     {
       "id": "legend",
@@ -735,8 +735,8 @@
     {
       "id": "ap1-label",
       "type": "text",
-      "x": 170,
-      "y": 200,
+      "x": 160,
+      "y": 260,
       "width": 90,
       "height": 30,
       "angle": 0,
@@ -773,7 +773,7 @@
       "id": "ap2-label",
       "type": "text",
       "x": 450,
-      "y": 200,
+      "y": 260,
       "width": 90,
       "height": 30,
       "angle": 0,
@@ -810,7 +810,7 @@
       "id": "ap3-label",
       "type": "text",
       "x": 740,
-      "y": 200,
+      "y": 260,
       "width": 90,
       "height": 30,
       "angle": 0,

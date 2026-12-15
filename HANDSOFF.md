@@ -76,6 +76,18 @@ solo con confirmación explícita.
 - **CG-NAT:** sección nueva «📡 CG-NAT: el PAT del operador» en el punto 2
   (`100.64.0.0/10` de RFC 6598, NAT444 y la pérdida del *port forwarding*) y
   fila propia en la tabla de problemas del punto 7.
+- **Revisión visual de los diagramas UD08–UD13** (23 SVG renderizados y
+  revisados). Corregidos 7: `u09-igp-egp` (la flecha EGP une R2 con el router
+  del ISP), `u09-areas-ospf` (caja de red externa conectada a R0 ASBR y nota
+  ampliada), `u12-cobertura-canales` (celdas grandes que se solapan ~17 % en
+  el pasillo y cubren las 6 aulas, con las aulas y el rótulo del pasillo por
+  encima), `u12-capwap-wlc` (WLC y red cableada separados del AP para que
+  respire el rótulo del túnel), `u13-stacking` (fuera los dos «acceso»
+  sobrantes, título/subtítulo centrados y nota sin salto roto),
+  `u13-redundancia-capas` («EtherChannel» pasa a ser etiqueta de capa a la
+  izquierda) y `u13-stp-failover` (fuera el enlace sobrante Acceso-A ↔
+  Acceso-B y su etiqueta). SVG regenerados con `render` offline del MCP y
+  `check:diagrams` en 0 fallos. Resto de diagramas UD08–UD13 correctos.
 
 ## Pendiente (candidatos ya identificados)
 
@@ -105,10 +117,12 @@ conteos de examen (05/03), cabeceras de laboratorio (06/02, 09/04), relay de
 
 El MCP `mcp-excalidraw-server` necesita la pestaña del lienzo abierta
 (`http://127.0.0.1:3000`, o `EXPRESS_SERVER_URL` si se usa otro puerto). Si no
-está disponible, se puede regenerar el par `.excalidraw` + `.svg` con un script
-de Node que emita la misma geometría y reutilice el bloque `<defs>` con la
-fuente Cascadia incrustada de otro SVG del proyecto; **nunca** usar
-`import-scene` para reimportar (degrada el SVG).
+está disponible, se puede regenerar el `.svg` sin servidor con el render
+headless del propio paquete (incrusta la fuente Cascadia):
+`node ~/.npm/_npx/<hash>/node_modules/mcp-excalidraw-server/dist/bin.js render public/diagrams/x.excalidraw --out public/diagrams/x.svg`.
+También se puede escribir el par `.excalidraw` + `.svg` con un script de Node
+que emita la misma geometría; **nunca** usar `import-scene` para reimportar
+(degrada el SVG).
 
 Pasos por diagrama:
 
